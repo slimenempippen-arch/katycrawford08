@@ -22,6 +22,6 @@ export default defineConfig({
   nitro: false,
   vite: {
     // GitHub Pages project sites live under /<repo>/; the deploy workflow sets BASE_PATH.
-    base: process.env.BASE_PATH || "/",
+    base: process.env["BASE_PATH"] || "/",
   },
 });
