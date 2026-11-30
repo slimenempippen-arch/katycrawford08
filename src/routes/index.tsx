@@ -4,6 +4,7 @@ import { ArrowUpRight, LockKeyhole, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import photo from "@/assets/creator-profile.png.asset.json";
+import ctaPhoto from "@/assets/creator-cta.png.asset.json";
 import { AGE_CONFIRMATION_DURATION, AGE_CONFIRMATION_KEY, AGE_MODAL_DELAY, creator, hasAgeConfirmation } from "@/lib/creator-config";
 
 export const Route = createFileRoute("/")({
@@ -50,7 +51,7 @@ function Index() {
         </section>
         <section className="links-section" aria-label="Explore my content">
           <p className="tagline">See all of my other content 🤍</p>
-          <Button variant="creatorPhoto" onClick={openContent} disabled={waiting} aria-label="See more of me"><img src={photo.url} alt="" className="cta-photo" /><span className="cta-shade" /><span className="cta-avatar"><img src={photo.url} alt="" /></span><span className="cta-caption">See more of me <ArrowUpRight size={22} /></span></Button>
+          <Button variant="creatorPhoto" onClick={openContent} disabled={waiting} aria-label="See more of me"><img src={ctaPhoto.url} alt="" className="cta-photo" /><span className="cta-shade" /><span className="cta-avatar"><img src={photo.url} alt="" /></span><span className="cta-caption">See more of me <ArrowUpRight size={22} /></span></Button>
         </section>
         <footer className="creator-footer"><ShieldCheck size={12} /><span>18+ only</span></footer>
       </main>

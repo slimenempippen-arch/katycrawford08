@@ -5,3 +5,4 @@
 - [x] Verify page layout and interaction tests.
 - [x] Simplify to a large photo and one clear call to action matching the reference.
 - [x] Verify the simplified page and existing age-confirmation flow.
+- [x] Use the new photo with a bottom-focused crop for the See more of me button.
