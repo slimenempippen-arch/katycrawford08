@@ -3,3 +3,5 @@
 - [x] Set creator identity to Katy throughout the page.
 - [x] Connect and verify the confirmed Fanvue destination https://www.fanvue.com/katy.crawford08.
 - [x] Verify page layout and interaction tests.
+- [x] Simplify to a large photo and one clear call to action matching the reference.
+- [x] Verify the simplified page and existing age-confirmation flow.
