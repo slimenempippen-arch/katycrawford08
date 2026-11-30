@@ -3,9 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, LockKeyhole, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import photo from "@/assets/creator-profile.png.asset.json";
-import ctaPhoto from "@/assets/creator-cta.png.asset.json";
-import { AGE_CONFIRMATION_DURATION, AGE_CONFIRMATION_KEY, AGE_MODAL_DELAY, creator, hasAgeConfirmation } from "@/lib/creator-config";
+import { AGE_CONFIRMATION_DURATION, AGE_CONFIRMATION_KEY, AGE_MODAL_DELAY, creator, creatorImages, hasAgeConfirmation } from "@/lib/creator-config";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -45,13 +43,13 @@ function Index() {
     <div className="creator-page">
       <main className="creator-main">
         <section className="profile-section" aria-labelledby="creator-name">
-          <img src={photo.url} alt={`${creator.name} at the beach`} className="profile-photo" fetchPriority="high" />
+          <img src={creatorImages.profile} alt={`${creator.name} at the beach`} className="profile-photo" fetchPriority="high" />
           <div className="profile-shade" />
           <div className="profile-identity"><h1 id="creator-name">{creator.name}</h1><p className="handle">{creator.handle}</p></div>
         </section>
         <section className="links-section" aria-label="Explore my content">
           <p className="tagline">See all of my other content 🤍</p>
-          <Button variant="creatorPhoto" onClick={openContent} disabled={waiting} aria-label="See more of me"><img src={ctaPhoto.url} alt="" className="cta-photo" /><span className="cta-shade" /><span className="cta-avatar"><img src={photo.url} alt="" /></span><span className="cta-caption">See more of me <ArrowUpRight size={22} /></span></Button>
+          <Button variant="creatorPhoto" onClick={openContent} disabled={waiting} aria-label="See more of me"><img src={creatorImages.cta} alt="" className="cta-photo" /><span className="cta-shade" /><span className="cta-avatar"><img src={creatorImages.profile} alt="" /></span><span className="cta-caption">See more of me <ArrowUpRight size={22} /></span></Button>
         </section>
       </main>
       <Dialog open={gateOpen} onOpenChange={setGateOpen}><DialogContent className="age-dialog"><div className="modal-icon"><LockKeyhole size={25} /></div><span className="modal-eyebrow">A LITTLE CHECK BEFORE WE GET CLOSER</span><DialogTitle className="modal-title">18+ Only</DialogTitle><DialogDescription className="modal-description">This content is intended for adults only. By continuing, you confirm you are 18 years or older.</DialogDescription><Button variant="creator" onClick={continueToContent}>I’m 18+ — Continue<ArrowUpRight size={19} /></Button>{linkPending && <p className="pending-note" role="status">My private page is getting ready. Check back soon ♡</p>}<Button variant="ghost" onClick={() => setGateOpen(false)}>Go Back</Button><p className="modal-trust"><ShieldCheck size={12} /> Your choice is remembered for 7 days.</p></DialogContent></Dialog>

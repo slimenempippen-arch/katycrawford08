@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Application rules
+- Keep the app statically prerendered with Nitro disabled and deploy only the generated client output, so no production server runtime is required.
 - Keep creator identity and external destinations in a single browser-safe configuration module so links are easy to replace.
 - Gate premium destinations through an accessible age-confirmation dialog; only persist consent with an expiry after explicit confirmation, using local storage solely for this requested device preference.
 - Define creator-page visual styles and button variants in the global design system to keep presentation consistent.

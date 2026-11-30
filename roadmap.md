@@ -6,3 +6,7 @@
 - [x] Simplify to a large photo and one clear call to action matching the reference.
 - [x] Verify the simplified page and existing age-confirmation flow.
 - [x] Use the new photo with a bottom-focused crop for the See more of me button.
+- [x] Configure root-hosted static prerendering and disable the production server bundle.
+- [x] Replace managed photos and remote fonts with local public assets.
+- [x] Remove custom server entries, middleware, CSRF handling, and the direct Nitro dependency.
+- [x] Verify the build, tests, metadata, local assets, and existing age-confirmation flow.
