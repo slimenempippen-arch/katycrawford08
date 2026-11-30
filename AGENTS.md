@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep creator identity and external destinations in a single browser-safe configuration module so links are easy to replace.
+- Gate premium destinations through an accessible age-confirmation dialog; only persist consent with an expiry after explicit confirmation, using local storage solely for this requested device preference.
+- Define creator-page visual styles and button variants in the global design system to keep presentation consistent.

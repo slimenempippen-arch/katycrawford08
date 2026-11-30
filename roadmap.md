@@ -1,0 +1,5 @@
+- [x] Create the mobile-first creator page using the uploaded profile photo.
+- [x] Add free preview and age-confirmation flows with expiring remembered consent.
+- [x] Set creator identity to Katy throughout the page.
+- [x] Connect and verify the confirmed Fanvue destination https://www.fanvue.com/katy.crawford08.
+- [x] Verify page layout and interaction tests.
