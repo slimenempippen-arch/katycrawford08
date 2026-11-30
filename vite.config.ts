@@ -21,6 +21,7 @@ export default defineConfig({
   // No production server or Nitro output is needed for static hosting.
   nitro: false,
   vite: {
-    base: "/",
+    // GitHub Pages project sites live under /<repo>/; the deploy workflow sets BASE_PATH.
+    base: process.env.BASE_PATH || "/",
   },
 });

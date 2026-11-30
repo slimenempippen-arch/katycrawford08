@@ -30,6 +30,8 @@ jobs:
 
       - name: Build
         run: bun run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Verify static output
         run: test -s dist/client/index.html
