@@ -53,7 +53,6 @@ function Index() {
           <p className="tagline">See all of my other content 🤍</p>
           <Button variant="creatorPhoto" onClick={openContent} disabled={waiting} aria-label="See more of me"><img src={ctaPhoto.url} alt="" className="cta-photo" /><span className="cta-shade" /><span className="cta-avatar"><img src={photo.url} alt="" /></span><span className="cta-caption">See more of me <ArrowUpRight size={22} /></span></Button>
         </section>
-        <footer className="creator-footer"><ShieldCheck size={12} /><span>18+ only</span></footer>
       </main>
       <Dialog open={gateOpen} onOpenChange={setGateOpen}><DialogContent className="age-dialog"><div className="modal-icon"><LockKeyhole size={25} /></div><span className="modal-eyebrow">A LITTLE CHECK BEFORE WE GET CLOSER</span><DialogTitle className="modal-title">18+ Only</DialogTitle><DialogDescription className="modal-description">This content is intended for adults only. By continuing, you confirm you are 18 years or older.</DialogDescription><Button variant="creator" onClick={continueToContent}>I’m 18+ — Continue<ArrowUpRight size={19} /></Button>{linkPending && <p className="pending-note" role="status">My private page is getting ready. Check back soon ♡</p>}<Button variant="ghost" onClick={() => setGateOpen(false)}>Go Back</Button><p className="modal-trust"><ShieldCheck size={12} /> Your choice is remembered for 7 days.</p></DialogContent></Dialog>
     </div>

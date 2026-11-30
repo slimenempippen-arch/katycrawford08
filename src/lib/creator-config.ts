@@ -1,5 +1,5 @@
 export const creator = {
-  name: "Katy",
+  name: "Nurse Katy",
   handle: "@katy.crawford08",
   contentUrl: "https://www.fanvue.com/katy.crawford08",
 };
